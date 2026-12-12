@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Local runtime state, secrets, logs & OS files
+.env
+.env.*
+*.log
+*.bak
+config.json
+secrets.json
+.DS_Store
+Thumbs.db
+
+# Release archives
+*.zip

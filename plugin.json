@@ -1,0 +1,18 @@
+{
+  "name": "zotero",
+  "displayName": "Zotero",
+  "version": "1.0.0",
+  "description": "Connect Antigravity to your local Zotero desktop library (Zotero 7/10+): search papers, browse collections and tags, read PDF outlines, page ranges, full text, notes, and annotations, export BibTeX/CSL citations, and optionally write directly to your local library.",
+  "author": {
+    "name": "Waterfa258",
+    "url": "https://github.com/Waterfa258"
+  },
+  "homepage": "https://github.com/Waterfa258/antigravity-zotero",
+  "repository": "https://github.com/Waterfa258/antigravity-zotero",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "列出我 Zotero 文库里最近添加的 10 篇文献",
+    "在我的 Zotero 里按主题搜索相关文献并汇总核心结论与 BibTeX",
+    "读取 Zotero 中某篇文献的 PDF 大纲、关键章节和我的批注笔记"
+  ]
+}
