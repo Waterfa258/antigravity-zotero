@@ -1,8 +1,8 @@
 {
   "name": "zotero",
   "displayName": "Zotero",
-  "version": "1.0.0",
-  "description": "Connect Antigravity to your local Zotero desktop library (Zotero 7/10+): search papers, browse collections and tags, read PDF outlines, page ranges, full text, notes, and annotations, export BibTeX/CSL citations, and optionally write directly to your local library.",
+  "version": "1.1.0",
+  "description": "Connect Antigravity to your local Zotero desktop library (Zotero 7/10+): 45 MCP tools and 4 guided research skills for search, Scite retraction & citation vetting, OpenAlex gap discovery, multimodal PDF figure/equation reading, annotation synthesis, duplicate hygiene, BibTeX/CSL export, and optional local writes.",
   "author": {
     "name": "Waterfa258",
     "url": "https://github.com/Waterfa258"
@@ -11,8 +11,8 @@
   "repository": "https://github.com/Waterfa258/antigravity-zotero",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "列出我 Zotero 文库里最近添加的 10 篇文献",
-    "在我的 Zotero 里按主题搜索相关文献并汇总核心结论与 BibTeX",
-    "读取 Zotero 中某篇文献的 PDF 大纲、关键章节和我的批注笔记"
+    "列出我 Zotero 最近添加的文献，并检查是否有撤稿或争议文献",
+    "汇总某个 Zotero 分类下的论文，识别研究空白并导出 BibTeX",
+    "精读某篇 Zotero 论文的 PDF 图表与公式，并整理读书笔记写回 Zotero"
   ]
 }

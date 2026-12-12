@@ -12,7 +12,7 @@
       ],
       "env": {
         "ZOTERO_LOCAL": "true",
-        "ZOTERO_MCP_TOOLSETS": "libraries,pdf-geometry",
+        "ZOTERO_MCP_TOOLSETS": "libraries,pdf-geometry,scite,discovery,duplicates,relations",
         "NO_PROXY": "localhost,127.0.0.1,::1",
         "no_proxy": "localhost,127.0.0.1,::1"
       }
